@@ -1,0 +1,21 @@
+product_id,sku,product_name,description,category_id,brand_id,supplier_id,price,cost,weight_kg,is_active,created_at,updated_at
+1,SKU-000001,Pro Dispositivo 1,Descripción detallada del producto 1,6,11,2,473.82,199,39,false,2023-01-01,2024-03-30
+2,SKU-000002,Max Equipo 2,Descripción detallada del producto 2,3,10,3,47.76,21.97,11.3,true,2022-04-11,2024-03-10
+3,SKU-000003,Ultra Artículo 3,Descripción detallada del producto 3,10,15,1,447.79,259.72,4.5,true,2023-09-12,2026-03-19
+4,SKU-000004,Premium Gadget 4,Descripción detallada del producto 4,9,15,3,216.79,95.39,11.7,true,2022-01-02,2026-02-16
+5,SKU-000005,Smart Widget 5,Descripción detallada del producto 5,9,7,3,355.18,206,46.3,true,2023-01-05,2025-06-03
+6,SKU-000006,Mini Equipo 6,Descripción detallada del producto 6,1,14,6,383.22,164.78,26.8,true,2022-03-17,2024-03-02
+7,SKU-000007,Elite Pack 7,Descripción detallada del producto 7,2,13,8,14.96,8.98,49,true,2022-11-18,2025-07-01
+8,SKU-000008,Premium Producto 8,Descripción detallada del producto 8,3,15,4,193.09,81.1,12.4,true,2022-02-22,2025-11-07
+9,SKU-000009,Elite Artículo 9,Descripción detallada del producto 9,6,3,6,103.75,62.25,47.8,true,2022-09-24,2026-03-03
+10,SKU-000010,Pro Widget 10,Descripción detallada del producto 10,10,3,4,50.79,25.9,10.7,true,2023-08-02,2026-04-11
+11,SKU-000011,Básico Equipo 11,Descripción detallada del producto 11,10,10,3,17.37,9.38,22.7,true,2022-08-24,2024-06-27
+12,SKU-000012,Mega Gadget 12,Descripción detallada del producto 12,8,14,1,154.39,89.55,27.1,true,2022-05-20,2026-04-05
+13,SKU-000013,Pro Kit 13,Descripción detallada del producto 13,6,10,7,57.74,34.07,37.4,true,2023-02-26,2024-09-15
+14,SKU-000014,Elite Equipo 14,Descripción detallada del producto 14,4,13,5,86.17,38.78,49.2,false,2022-10-11,2024-03-22
+15,SKU-000015,Premium Herramienta 15,Descripción detallada del producto 15,6,8,3,48.43,31,5,true,2023-07-17,2025-03-04
+16,SKU-000016,Elite Gadget 16,Descripción detallada del producto 16,5,9,7,294.83,185.74,25.9,true,2023-08-03,2025-01-24
+17,SKU-000017,Mini Set 17,Descripción detallada del producto 17,10,5,1,201.08,106.57,13.7,true,2023-07-02,2024-04-17
+18,SKU-000018,Super Kit 18,Descripción detallada del producto 18,5,8,2,153.05,91.83,10.1,true,2022-06-27,2026-02-21
+19,SKU-000019,Básico Pack 19,Descripción detallada del producto 19,8,12,7,496.89,203.72,22.9,true,2022-01-19,2024-06-19
+20,SKU-000020,Mini Producto 20,Descripción detallada del producto 20,2,15,7,121.88,62.16,33.5,true,2023-01-15,2024-07-16

@@ -1,0 +1,4 @@
+order_id,order_number,customer_id,order_date,status,subtotal,discount_percent,shipping_cost,tax_amount,total_amount,payment_method,shipping_method,promotion_id,notes,mes
+65,ORD-20230822-00065,22,2023-08-22,procesando,1198.83,5,430,251.75,1820.64,credit_card,express,9.0,Nota del cliente: Envolver para regalo,2023-08
+46,ORD-20241020-00046,1,2024-10-20,pendiente,205.18,16,160,43.09,375.44,cash_on_delivery,same_day,3.0,Nota del cliente: Entregar por la tarde,2024-10
+82,ORD-20250511-00082,27,2025-05-11,entregado,867.16,12,200,182.1,1145.2,bank_transfer,same_day,9.0,Nota del cliente: Llamar antes,2025-05
